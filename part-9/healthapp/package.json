@@ -1,0 +1,17 @@
+{
+  "name": "healthapp",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Vikram",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "calculateBMI": "npx tsc && node dist/bmiCalculator.js",
+    "calculateExercises": "npx tsc && node dist/exerciseCalculator.js"
+  },
+  "dependencies": {
+    "typescript": "^7.0.2"
+  }
+}
